@@ -4,3 +4,14 @@ __pycache__/
 dist/
 build/
 .pytest_cache/
+
+# Local credentials and generated data
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+secret*.json
+node_modules/
+.DS_Store
